@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "notebooklm": {
+      "command": "node",
+      "args": ["/CAMINHO/ABSOLUTO/PARA/app/mcp-notebooklm/dist/index.js"],
+      "env": {
+        "NOTEBOOKLM_HEADLESS": "true",
+        "NOTEBOOKLM_TIMEOUT_MS": "90000"
+      }
+    }
+  }
+}
